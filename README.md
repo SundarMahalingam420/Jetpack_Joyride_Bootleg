@@ -6,6 +6,14 @@ A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://git
 
 This project was generated without an `ApplicationListener` implementation.
 
+## How To Run (Intellij IDEA)
+- Open the project in `Intellij IDEA`
+- Edit the run configuration
+- Select `java 21` and select module `My2dGameV2.lwjgl3.main`
+- Select apply and ok
+- Run the Project
+
+
 ## Platforms
 
 - `core`: Main module with the application logic shared by all platforms.
