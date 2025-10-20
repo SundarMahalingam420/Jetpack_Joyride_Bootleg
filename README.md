@@ -1,5 +1,7 @@
 # 2dGame V2
 
+Game was created on April 2025
+
 A [libGDX](https://libgdx.com/) project generated with [gdx-liftoff](https://github.com/libgdx/gdx-liftoff).
 
 This project was generated without an `ApplicationListener` implementation.
